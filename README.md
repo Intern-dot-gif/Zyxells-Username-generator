@@ -1,4 +1,4 @@
-# Zyxell's-Username-sinper
+# Zyxell's-Username-generator
 
 > if you find a bug please let me know so i can fix it!
 > 
