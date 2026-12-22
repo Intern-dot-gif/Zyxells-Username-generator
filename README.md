@@ -2,7 +2,7 @@
 
 > if you find a bug please let me know so i can fix it!
 > 
-> ***any slurs that it types are not my fault i was to lazy to write a safeguard for it so my bad :P***
+> ***any slurs that it types are not my fault i was to lazy to write a safeguard for it so my bad :P, but will be added in a future update!***
 >
 > The project Source code is publicly available :D
 > 
