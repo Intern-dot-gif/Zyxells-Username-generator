@@ -4,7 +4,7 @@
 >
 > if you find a bug please let me know so i can fix it!
 > 
-> ***any slurs that it types are not my fault i was to lazy to write a safeguard for it so my bad :P, has been added in Version 1.1.0 Geode!***
+> ***any slurs that it generates are not my fault i was to lazy to write a safeguard for it so my bad :P, !has been added in Version 1.1.0 Geode!***
 >
 > The project Source code is publicly available (in Releases) :D
 > 
