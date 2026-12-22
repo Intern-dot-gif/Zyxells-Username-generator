@@ -1,9 +1,8 @@
 # Zyxell's-Username-sinper
 
+> if you find a bug please let me know so i can fix it!
 > ***any slurs that it types are not my fault i was to lazy to write a safeguard for it so my bad :P***
-
-The project Source code is publicly available :D
-
+> The project Source code is publicly available :D
 > Note: if you want to learn the functions aka what does what I've added notes so you can learn and make your own software one day :)
 
 A fast terminal tool that finds free usernames on Discord, Roblox, TikTok, Instagram, YouTube, GitHub, Twitch, Reddit and Minecraft.
