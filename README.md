@@ -4,7 +4,7 @@
 > 
 > ***any slurs that it types are not my fault i was to lazy to write a safeguard for it so my bad :P, but will be added in a future update!***
 >
-> The project Source code is publicly available :D
+> The project Source code is publicly available (in Releases) :D
 > 
 > Note: if you want to learn the functions aka what does what I've added notes so you can learn and make your own software one day :)
 
